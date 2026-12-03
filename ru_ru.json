@@ -1,0 +1,8 @@
+{
+  "screen.winterblizzard.title": "Зимняя метель",
+  "screen.winterblizzard.toggle.on": "Метель: ВКЛ",
+  "screen.winterblizzard.toggle.off": "Метель: ВЫКЛ",
+  "screen.winterblizzard.hint": "Метель, сугробы и следы на снегу",
+  "command.winterblizzard.on": "Зимняя метель включена",
+  "command.winterblizzard.off": "Зимняя метель выключена"
+}

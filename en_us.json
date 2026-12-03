@@ -1,0 +1,8 @@
+{
+  "screen.winterblizzard.title": "Winter Blizzard",
+  "screen.winterblizzard.toggle.on": "Blizzard: ON",
+  "screen.winterblizzard.toggle.off": "Blizzard: OFF",
+  "screen.winterblizzard.hint": "Blizzard particles, snow drifts and footprints",
+  "command.winterblizzard.on": "Winter Blizzard: enabled",
+  "command.winterblizzard.off": "Winter Blizzard: disabled"
+}

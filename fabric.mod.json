@@ -1,0 +1,24 @@
+{
+  "schemaVersion": 1,
+  "id": "winterblizzard",
+  "version": "${version}",
+  "name": "Winter Blizzard",
+  "description": "Permanent blizzard, real snow drifts and footprints in the snow. Toggle with /blizzard or from the Mod Menu settings screen.",
+  "authors": ["Winter"],
+  "license": "All-Rights-Reserved",
+  "environment": "*",
+  "entrypoints": {
+    "main": ["com.winter.blizzard.WinterBlizzard"],
+    "client": ["com.winter.blizzard.client.WinterBlizzardClient"],
+    "modmenu": ["com.winter.blizzard.client.ModMenuIntegration"]
+  },
+  "depends": {
+    "fabricloader": ">=0.18.1",
+    "minecraft": "~1.21.11",
+    "java": ">=21",
+    "fabric-api": "*"
+  },
+  "suggests": {
+    "modmenu": "*"
+  }
+}
